@@ -3,3 +3,6 @@ __pycache__/
 target/
 .idea/
 *.log
+
+# resultados de teste de carga gerados localmente (os oficiais ficam em testes-carga/resultados-oficiais)
+testes-carga/resultados/

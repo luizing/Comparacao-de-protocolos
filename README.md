@@ -18,6 +18,10 @@ O script prepara o ambiente Python, compila as versões Java e abre cada servido
 - **Para parar**, feche as janelas dos servidores. Os dados ficam em memória e zeram a cada execução.
 - Opções: `-SemJava` (só Python) e `-SemPython` (só Java).
 
+## Testes de carga
+
+Com os servidores no ar, dê dois cliques em **`rodar-testes.bat`**. Ele roda o Locust contra as 8 versões (10, 50 e 100 usuários) e gera gráficos e tabelas em `testes-carga/resultados/`. Detalhes em [testes-carga/README.md](testes-carga/README.md).
+
 ## Portas
 
 |          | REST | GraphQL | SOAP | gRPC  |
@@ -39,7 +43,8 @@ python/graphql Strawberry + FastAPI
 python/soap    FastAPI + lxml (mesmo contrato do streaming.xsd)
 python/grpc    grpcio (mesmo catalogo.proto)
 frontend/      página única + server.py (proxy por causa do CORS e ponte gRPC)
-rodar-tudo.bat / rodar-tudo.ps1
+testes-carga/  Locust: cenário, execução e gráficos
+rodar-tudo.bat / rodar-tudo.ps1 / rodar-testes.bat
 ```
 
 Cada pasta tem um README com o passo a passo para rodar só aquela versão.

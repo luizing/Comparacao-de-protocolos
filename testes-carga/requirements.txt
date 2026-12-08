@@ -1,0 +1,5 @@
+locust
+matplotlib
+requests
+grpcio
+protobuf
